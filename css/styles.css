@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:#0d1f16;color:#e8f3ea;line-height:1.55}
+header{padding:28px 20px 8px;max-width:880px;margin:0 auto;position:relative}
+h1{margin:0;font-size:2rem;letter-spacing:.5px}
+#tag{color:#a9cbb2;margin:6px 0 0}
+#lang{position:absolute;top:28px;right:20px;background:#1d3a28;color:#e8f3ea;border:1px solid #35654a;border-radius:999px;padding:8px 16px;cursor:pointer;font-size:1rem}
+#lang:hover{background:#26503a}
+nav{max-width:880px;margin:14px auto 0;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px}
+nav button{background:#16301f;color:#cfe6d4;border:1px solid #2c523c;border-radius:999px;padding:8px 16px;cursor:pointer;font-size:.95rem}
+nav button.on{background:#2e7d4f;color:#fff;border-color:#2e7d4f;font-weight:600}
+main{max-width:880px;margin:0 auto;padding:18px 20px 30px;display:grid;gap:14px}
+.card{background:#142a1c;border:1px solid #24452f;border-radius:14px;padding:16px 18px;margin:0}
+.card h3{margin:0 0 8px;font-size:1.1rem}
+.card p{margin:6px 0}
+.sci{font-style:italic;color:#a9cbb2;font-weight:400;font-size:.95rem}
+.src{color:#8fb598;font-size:.85rem}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;background:#2c523c;color:#dff2e3}
+.badge.critical{background:#7a1f1f}.badge.endangered{background:#8a5a12}.badge.extinct-wild{background:#4a4a4a}
+.badge.grade-strong{background:#2e7d4f}.badge.grade-possible{background:#8a5a12}.badge.grade-weak{background:#4a4a4a}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select{background:#0f2417;color:#e8f3ea;border:1px solid #35654a;border-radius:10px;padding:10px 12px;font-size:1rem}
+input[type=search]{flex:1;min-width:180px}
+button.primary,.row button,.filebtn{background:#2e7d4f;color:#fff;border:none;border-radius:10px;padding:10px 18px;cursor:pointer;font-size:1rem}
+.row button,.filebtn{background:#1d3a28;border:1px solid #35654a}
+.check{display:block;padding:8px 12px;background:#142a1c;border:1px solid #24452f;border-radius:10px;cursor:pointer}
+fieldset.card legend{font-weight:600;padding:0 6px}
+fieldset .check{margin-top:8px}
+.explain{color:#a9cbb2;min-height:1em}
+.form{display:grid;gap:12px;background:#142a1c;border:1px solid #24452f;border-radius:14px;padding:16px 18px}
+.form label{display:grid;gap:6px}
+.err{color:#ff9d9d;min-height:1em;margin:0}
+.empty{color:#a9cbb2}
+.safety{background:#2a2113;border:1px solid #6b5518;border-radius:14px;padding:14px 18px}
+footer{max-width:880px;margin:0 auto;padding:0 20px 34px;color:#8fb598;font-size:.88rem}
+@media(max-width:480px){h1{font-size:1.6rem}#lang{top:20px}main,nav,header,footer{padding-left:14px;padding-right:14px}}
